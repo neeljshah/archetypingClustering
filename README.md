@@ -1,13 +1,14 @@
 # 🧬 Behavioral Archetyping
-### Part 4 of the Basketball Intelligence Suite
+### One of four NBA analytics dashboards (momentum, shot creation, gravity, archetypes)
+
+**Data note:** The method and the dashboard are the deliverable. The named-player figures were produced from an NBA tracking export that is not redistributed and cannot be reproduced from this repository.
+
 
 > **Clustering players by *how* they play -- not just how much -- to reveal functional identity beyond box score labels.**
 
 ---
 
 ## 📸 Dashboard Preview
-
-![Behavioral Archetyping Dashboard](demo.gif)
 
 > *Interactive Power BI dashboard -- filter by Team and Player to explore shot profiles, entropy, and tactical classification.*
 
@@ -70,7 +71,7 @@ The result is a set of **functional archetypes** (Above the Break, Left Tree, Mi
 
 ## 🧠 Key Insight
 
-> **Amir Coffey** (Brooklyn Nets era) shows a **Complexity Score of 1.59** and a **Tactical Mode of Elite Versatility** -- meaning his shot selection is genuinely hard to predict and defend. Contrast this with a player like a classic rim-runner whose radar chart spikes only toward the paint and RA zones, making their game far easier to scheme against.
+> In the sample run, **Amir Coffey** showed a **Complexity Score of 1.59** and a **Tactical Mode of Elite Versatility**, meaning his shot selection was less predictable. Contrast this with a player like a classic rim-runner whose radar chart spikes only toward the paint and RA zones, making their game far easier to scheme against.
 
 ---
 
@@ -97,7 +98,7 @@ Step 4: Entropy Scoring
 
 ## 🚀 How to Use
 
-1. Clone the repo and open the `.pbix` file in Power BI Desktop
+1. The `.pbix` file is not in this repository; rebuild the dashboard in Power BI Desktop with the DAX measures in `DAX`
 2. Select a **Team** from the dropdown, then drill into individual **Players**
 3. The Radar Chart, Entropy Map, and Versatility Map all update per selection
 4. Use the Offensive Value scatter to compare archetypes league-wide
@@ -108,19 +109,17 @@ Step 4: Entropy Scoring
 ## 📁 Repository Structure
 
 ```
-Player-Archetypes/
-├── data/
-│   └── shot_zones_cleaned.csv
-├── notebooks/
-│   └── clustering_pipeline.ipynb
-├── dashboard/
-│   └── BehavioralArchetyping.pbix
+archetypingClustering/
+├── DAX                # DAX measures
+├── entropy.py         # Python feature scripts
+├── shotSelection.py
+├── versatility.py
 └── README.md
 ```
 
 ---
 
-## 🔗 Part of the Basketball Intelligence Suite
+## 🔗 The four NBA dashboards
 
 | Part | Project | Focus |
 |---|---|---|
